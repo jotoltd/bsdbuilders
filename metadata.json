@@ -1,0 +1,6 @@
+{
+  "name": "BSD Builders",
+  "description": "Modern, responsive website for BSD Builders showcasing extensions, conversions, renovations, and custom construction solutions with an interactive cost estimator and quote booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
